@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RDXMC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">RDXMC</div>
+  <div class="menu" onclick="toggleMenu()">☰</div>
+</header>
+
+<div id="dropdown" class="dropdown">
+  <button onclick="showRules()">Rules</button>
+</div>
+
+<section class="hero">
+  <h1><span>RDX</span>MC</h1>
+  <p>IP: play.rdxmc.qzz.io:23342</p>
+</section>
+
+<section class="container">
+  <h2>Ranks</h2>
+  <div class="grid">
+    <div class="box" onclick="buyRank('VIP',100)">VIP</div>
+    <div class="box" onclick="buyRank('Premium',150)">Premium</div>
+    <div class="box" onclick="buyRank('Creator',1500)">Creator</div>
+    <div class="box" onclick="buyRank('Owner',2600)">Owner</div>
+  </div>
+</section>
+
+<!-- BUY POPUP -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <h3 id="rankTitle"></h3>
+
+    <input id="username" placeholder="Enter your Minecraft name">
+    <input id="coupon" placeholder="Discount coupon (optional)">
+
+    <button onclick="payment('paypal')">PayPal</button>
+    <button onclick="payment('bkash')">bKash</button>
+    <button onclick="payment('nagad')">Nagad</button>
+
+    <button onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+<!-- PAYMENT POPUP -->
+<div id="paymentBox" class="popup">
+  <div class="popup-content">
+    <h3 id="paymentText"></h3>
+    <p id="number"></p>
+
+    <input id="code" placeholder="Enter payment code">
+    <button onclick="confirmPayment()">Confirm</button>
+  </div>
+</div>
+
+<!-- RULES -->
+<div id="rulesBox" class="popup">
+  <div class="popup-content rules">
+    <h3>Server Rules</h3>
+    <pre>
+1.1 if break rules = ban
+1.2 hack = ban
+1.3 illegal swords = ban
+1.4 tpa kill = ban
+
+2.1 no reason ban = warn
+2.2 speed hack = warn
+2.3 kill aura = warn
+
+3.1 spam = mute
+3.5 spam noob = 10 min mute
+    </pre>
+    <button onclick="closeRules()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

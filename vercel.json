@@ -1,0 +1,5 @@
+{
+  "routes": [
+    { "src": "/999", "dest": "/admin.html" }
+  ]
+}
